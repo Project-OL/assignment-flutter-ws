@@ -1,0 +1,13 @@
+{
+    "name": "live-event-server",
+    "version": "1.0.0",
+    "description": "WebSocket server for gift and entry events",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "ws": "^8.13.0",
+        "uuid": "^9.0.0"
+    }
+}
